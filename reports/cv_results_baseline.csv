@@ -1,0 +1,5 @@
+Model,precision,recall,f1,roc_auc
+Logistic Regression,0.165,0.823,0.275,0.92
+Decision Tree,0.791,0.716,0.75,0.855
+Random Forest,0.873,0.76,0.812,0.974
+XGBoost,0.791,0.79,0.79,0.972

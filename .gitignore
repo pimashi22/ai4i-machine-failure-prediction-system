@@ -1,0 +1,25 @@
+# Local database (work orders)
+data/work_orders.sqlite3
+data/work_orders.sqlite3-shm
+data/work_orders.sqlite3-wal
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+.env
+.env.*
+!frontend/.env.example
+
+# Editor / OS
+.idea/
+.DS_Store
+Thumbs.db
