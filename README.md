@@ -22,7 +22,7 @@ This project covers the full machine learning lifecycle on the **AI4I 2020 Predi
 
 A trained classifier estimates the **probability of machine failure** from sensor readings such as temperature, rotational speed, torque and tool wear. Predictions are served through a **FastAPI** backend and displayed in a **React** dashboard, where technicians can assess a machine, see its risk level and recommended action, and raise **work orders** that are tracked to completion.
 
-> Built as a group project. See the [Team](#-team) section.
+> Built as a group project.
 
 ## ✨ Features
 
@@ -154,15 +154,6 @@ The Streamlit app reads the `BACKEND_URL` environment variable.
 - Local pilot: work orders are stored in a local SQLite database on the API host
 - The technician name shown in the UI is not authenticated
 - The dataset is synthetic, so the model should not be treated as production-ready
-
-## 👥 Team
-
-| Name | GitHub | Contribution |
-|---|---|---|
-| Pimashi | [@pimashi22](https://github.com/pimashi22) | Add your part here |
-| Member 2 | [@username](https://github.com/username) | Add their part here |
-| Member 3 | [@username](https://github.com/username) | Add their part here |
-| Member 4 | [@username](https://github.com/username) | Add their part here |
 
 ## 📚 Dataset
 
